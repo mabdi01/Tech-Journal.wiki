@@ -14,25 +14,18 @@ Any problems you ran into during the lab, and what troubleshooting steps you too
 
 Network Discovery Lab Part 1
 
-There are points for completing the lab questions/screenshots and points for the Tech Journal. Do BOTH.
-
-Screenshots and answers  in a .doc(x) file, lab notes in GitHub:
 
 Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.
 
-Remember, for each lab your tech journal should include:
 
-A brief (one sentence) summary describing what you did in the lab.
-Any commands or instructions that you found useful and will need to use again in the future.
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Individual labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
+
  
 
-As you are working on the lab - take notes in a GitHub: here are some tips on what to cover
 
 Network Discovery Lab Part 1
 
 Run the command ipconfig 
+
 
 Fill in the following information for your Ethernet Adapter  (1 Point): Add screen capture 
 IPv4 Address
