@@ -1,5 +1,8 @@
 pre-lab: We downloaded Kai01 and Win10 and ran them through VSphere (vCenter 02.cyber.local).
 
+
+Lab 1-1 - Network Connectivity testing
+
 In this lab, I run commands like ipconfig, ipconfig /all, traceroute, and nslookup to find much information about my internet/ethernet adapter. 
 
  
