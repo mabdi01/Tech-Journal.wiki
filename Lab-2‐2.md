@@ -12,6 +12,7 @@ Consider:
 What is a MAC address and what are its components?
 
 How to get a MAC address.
+Mac address is
 What is Wireshark and how to use it. 
 Wireshark is site to analyze network traffic 
 How to find a protocol in Wireshark.
