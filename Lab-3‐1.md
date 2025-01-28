@@ -1,8 +1,11 @@
 A brief (one sentence) summary describing what you did in the lab.
 During the lab We use Kali and wireshark.
 We use ip-s-s neigh flash all before running 
+
+
 Any commands or instructions that you found useful and will need to use again in the future.
 arp in wireshark for ARP traffic
+
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 My computre did not run perfecft so we had to resart but eventually it worked
 fig
