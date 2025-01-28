@@ -5,13 +5,12 @@ Any commands or instructions that you found useful and will need to use again in
 Using the ICMP display filter in Wireshark was particularly useful.
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them:
-One challenge was identifying the ICMP Ping Request packets. Troubleshooting involved carefully filtering the packets and consulting Wireshark documentation.
+One challenge was identifying the findin mac addresses, but I figure out 
 
 Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document. Consider:
 
 1. What is a MAC address, and what are its components?
-A MAC address is a unique identifier assigned to a device, such as a computer or phone. It consists of six pairs of hexadecimal numbers separated by colons or hyphens (e.g., 00:1A:2B:3C:4D:5E).
-
+A MAC address is a unique identifier assigned to a device, such as a computer or phone. 
 2. How to get a MAC address:
 To find a MAC address, you can use the command prompt on your computer. For example, on Windows, type ipconfig /all, and look for the "Physical Address" under your network adapter 
 
