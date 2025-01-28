@@ -10,9 +10,11 @@ Individual labs will also contain specific items to include or questions to answ
 Consider:
 
 What is a MAC address and what are its components?
-
+Mac adress are adress assigned to unqiue device (compture etc)
 How to get a MAC address.
+To get Mac address we need to go
 Mac address is
 What is Wireshark and how to use it. 
-Wireshark is site to analyze network traffic 
+Wireshark is site to analyze network traffic.You click capture packet to run it  
 How to find a protocol in Wireshark.
+the protocal is next to destination or throught the interent protocal
