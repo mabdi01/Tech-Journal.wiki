@@ -14,6 +14,7 @@ Reflection:
 I struggled with this lab at first because we had to use Linux, which I’m not familiar with, but I eventually figured it out and successfully completed the exercise.
 
 How to dump your ARP cache in Linux:
+
 To dump the ARP cache in Linux, use the command arp -a in the terminal.
 
 
