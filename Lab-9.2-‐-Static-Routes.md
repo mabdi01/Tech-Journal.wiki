@@ -7,7 +7,8 @@ Any commands or instructions that you found useful and will need to use again in
 The static routing section under config
 
 
-
+Problems you encountered during the lab and the troubleshooting steps you took to fix them
+it took while to config the router but i managed to figure out.
 
 
 Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document. 
